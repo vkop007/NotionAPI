@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Notion Proxy Credentials",
+  "version": "1.0.0",
+  "description": "One click: grab your Notion token_v2 + user id for the local notionproxy. Reads cookies locally only.",
+  "permissions": ["cookies"],
+  "host_permissions": ["https://www.notion.so/*", "https://notion.so/*", "https://*.notion.so/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Notion Proxy Credentials"
+  }
+}

@@ -1,0 +1,20 @@
+# notionproxy — WHITELIST .gitignore
+# Publish ONLY the single obfuscated bundle + what a user needs to run it.
+# Everything else (TypeScript source, .env, node_modules, tests, tsconfig,
+# package.json, build script, dev README, dist/) stays private.
+
+# 1) Ignore everything at the repo root (top level only, so re-includes below work).
+/*
+
+# 2) Re-include only the files/folders that SHOULD be published:
+!/.gitignore
+!/README.md
+!/.env.example
+!/notionproxy.js
+!/extension/
+
+# Notes:
+# - `.env` (real secrets) is caught by `/*` above and never re-included → stays private.
+# - `!/extension/` re-includes the whole folder and its contents (the token helper).
+# - Source files (main.ts, server.ts, ai.ts, build.ts, src/, test.ts) are never
+#   re-included, so only the obfuscated notionproxy.js ships.

@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      body { font: 13px -apple-system, system-ui, sans-serif; width: 390px; padding: 14px; color: #222; }
+      h1 { font-size: 14px; margin: 0 0 4px; }
+      p.note { margin: 0 0 10px; color: #666; font-size: 12px; }
+      code { background: #f3f3f3; padding: 1px 5px; border-radius: 4px; }
+      textarea { width: 100%; height: 92px; box-sizing: border-box; font-family: ui-monospace, Menlo, monospace; font-size: 12px; padding: 8px; border: 1px solid #ccc; border-radius: 6px; }
+      .row { display: flex; gap: 8px; margin-top: 8px; }
+      button { padding: 7px 12px; cursor: pointer; border: 1px solid #ccc; border-radius: 6px; background: #fafafa; }
+      button.primary { background: #2383e2; color: #fff; border-color: #2383e2; }
+      #status { margin-top: 10px; font-size: 12px; color: #555; min-height: 16px; }
+    </style>
+  </head>
+  <body>
+    <h1>Notion Proxy Credentials</h1>
+    <p class="note">Be logged into <code>notion.so</code>, then copy these into <code>notionproxy/.env</code>.</p>
+    <textarea id="out" readonly placeholder="reading your Notion session…"></textarea>
+    <div class="row">
+      <button id="copy" class="primary">Copy .env</button>
+      <button id="refresh">Refresh</button>
+    </div>
+    <div id="status">Reading cookies…</div>
+    <script src="popup.js"></script>
+  </body>
+</html>
