@@ -9,6 +9,7 @@
 # 2) Re-include only the files/folders that SHOULD be published:
 !/.gitignore
 !/README.md
+!/LICENSE
 !/.env.example
 !/notionproxy.js
 !/extension/

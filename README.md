@@ -317,3 +317,16 @@ Run it with `bun notionproxy.js` (server) or `bun notionproxy.js ai "..."` (CLI)
 - The server binds to **`127.0.0.1` (localhost) with no authentication**. That's fine for personal local use. **Do not** change `HOST` to `0.0.0.0` or expose the port — anyone who could reach it would be using your Notion account.
 - Everything runs locally. The only outbound calls are to `notion.so` itself.
 - This uses Notion's private API and is intended for personal use; it isn't affiliated with or endorsed by Notion.
+
+---
+
+## License
+
+Licensed under a **modified MIT license that requires attribution**: the credit
+
+```
+Made By VK — https://discord.gg/bnZa5uDCmV
+```
+
+must be kept in copies of the software and in its output (including the startup banner).
+See [LICENSE](LICENSE) for the full terms.
